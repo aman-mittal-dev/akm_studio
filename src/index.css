@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Cormorant+Garamond:wght@400;500;600&family=DM+Serif+Display&family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600;700&family=Lora:wght@400;500&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Cormorant Garamond', serif;
+  --font-sans: 'Inter', sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { min-width: 320px; background: #fffdf9; color: #182b27; font-family: 'Inter', sans-serif; }
+  button, a { -webkit-tap-highlight-color: transparent; }
+  button { cursor: pointer; }
+  ::selection { background: #d9b276; color: #18312b; }
+}
+
+@layer components {
+  .font-display { font-family: 'Cormorant Garamond', serif; }
+  .studio { background: #fffdf9; color: #172c27; }
+  .eyebrow { font-size: .68rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: #8f663c; }
+  .section-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.75rem, 6vw, 5.2rem); line-height: .95; letter-spacing: -.025em; }
+  .button-gold { display: inline-flex; align-items: center; gap: .6rem; border-radius: 9999px; background: #d9b276; padding: 1rem 1.35rem; color: #173a32; font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; transition: .2s; }
+  .button-gold:hover { background: #ebc78f; transform: translateY(-2px); }
+  .button-ghost { display: inline-flex; align-items: center; border: 1px solid rgb(255 255 255 / .3); border-radius: 9999px; padding: 1rem 1.35rem; color: white; font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; transition: .2s; }
+  .button-ghost:hover { background: white; color: #173a32; }
+  .event-input { width: 100%; border: 1px solid rgb(255 255 255 / .2); border-radius: .8rem; background: rgb(255 255 255 / .1); padding: .85rem 1rem; color: white; outline: none; }
+  .event-input::placeholder { color: rgb(255 255 255 / .45); }
+  .event-input option { color: #1b2926; }
+  .event-input:focus { border-color: rgb(255 255 255 / .6); }
+  .admin-card { border: 1px solid rgb(0 0 0 / .07); border-radius: 1rem; background: white; box-shadow: 0 1px 2px rgb(0 0 0 / .02); }
+  .admin-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.25rem, 5vw, 3.3rem); line-height: 1; }
+  .admin-kicker { margin-bottom: .5rem; font-size: .62rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #9b7043; }
+  .admin-primary { display: inline-flex; align-items: center; justify-content: center; gap: .45rem; border-radius: .7rem; background: #15362f; padding: .75rem 1rem; color: white; font-size: .67rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+  .admin-label { display: grid; gap: .45rem; font-size: .68rem; font-weight: 700; letter-spacing: .06em; color: rgb(0 0 0 / .55); }
+  .admin-input { width: 100%; border: 1px solid rgb(0 0 0 / .12); border-radius: .7rem; background: white; padding: .75rem .8rem; color: #1a2926; font-size: .85rem; font-weight: 400; letter-spacing: 0; outline: none; }
+  .admin-input:focus { border-color: #a47845; box-shadow: 0 0 0 3px rgb(164 120 69 / .1); }
+  .status { display: inline-flex; width: fit-content; border-radius: 999px; padding: .3rem .6rem; font-size: .58rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+  .status-live { background: #e0f2e9; color: #17603f; }
+  .status-draft { background: #eeeae4; color: #6d6257; }
+  .status-expired { background: #f5e3e1; color: #8d3f38; }
+  .icon-button { display: grid; height: 2.25rem; width: 2.25rem; place-items: center; border: 1px solid rgb(0 0 0 / .1); border-radius: .55rem; transition: .15s; }
+  .icon-button:hover { background: #f0ece5; }
+  .gallery-viewport { scrollbar-width: thin; scrollbar-color: rgb(0 0 0 / .25) transparent; }
+  .gallery-track { display: flex; width: max-content; animation: gallery-scroll var(--gallery-duration, 36s) linear infinite; will-change: transform; }
+  .gallery-group { display: flex; flex-shrink: 0; gap: .75rem; padding-right: .75rem; }
+  .gallery-pause:hover { animation-play-state: paused; }
+}
+
+@keyframes gallery-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  .gallery-track { animation: none !important; }
+}
