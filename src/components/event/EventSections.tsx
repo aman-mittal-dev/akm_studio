@@ -154,11 +154,11 @@ export function ContactSection({ event, theme }: { event: EventRecord; theme: Ev
 }
 
 export function EventFooter({ event, theme }: { event: EventRecord; theme: EventTheme }) {
-  return <footer className="px-5 py-10 text-center text-xs" style={{ backgroundColor: theme.primary, color: '#fff' }}><span className="text-xl" style={{ color: theme.accent }}>{theme.motif}</span><p className="mt-3 uppercase tracking-[.25em] opacity-60">{event.names} · {new Date(`${event.date}T00:00:00`).getFullYear()}</p><p className="mt-5 opacity-40">Website crafted by AKM Studio</p></footer>
+  return <footer className="px-5 py-10 text-center text-xs" style={{ backgroundColor: theme.primary, color: '#fff' }}><span className="text-xl" style={{ color: theme.accent }}>{theme.motif}</span><p className="mt-3 uppercase tracking-[.25em] opacity-60">{event.names} · {new Date(`${event.date}T00:00:00`).getFullYear()}</p><p className="mt-5 opacity-40">Website crafted by AKM STUDIO</p></footer>
 }
 
 export function ExpiredEventPage({ event, theme }: { event: EventRecord; theme: EventTheme }) {
-  return <main className="grid min-h-screen place-items-center px-5 text-center" style={{ backgroundColor: theme.surface, color: theme.ink }}><div className="max-w-lg"><span className="text-4xl" style={{ color: theme.accent }}>{theme.motif}</span><p className="mt-7 text-xs uppercase tracking-[.3em]">A beautiful chapter</p><h1 className="mt-5 text-6xl" style={{ fontFamily: theme.display }}>{event.names}</h1><p className="mt-6 leading-7 opacity-60">This celebration website has now closed. Thank you for being part of these cherished memories.</p><a href="/" className="mt-9 inline-block rounded-full px-6 py-3 text-xs font-bold uppercase tracking-widest text-white" style={{ backgroundColor: theme.primary }}>Visit AKM Studio</a></div></main>
+  return <main className="grid min-h-screen place-items-center px-5 text-center" style={{ backgroundColor: theme.surface, color: theme.ink }}><div className="max-w-lg"><span className="text-4xl" style={{ color: theme.accent }}>{theme.motif}</span><p className="mt-7 text-xs uppercase tracking-[.3em]">A beautiful chapter</p><h1 className="mt-5 text-6xl" style={{ fontFamily: theme.display }}>{event.names}</h1><p className="mt-6 leading-7 opacity-60">This celebration website has now closed. Thank you for being part of these cherished memories.</p><a href="/" className="mt-9 inline-block rounded-full px-6 py-3 text-xs font-bold uppercase tracking-widest text-white" style={{ backgroundColor: theme.primary }}>Visit AKM STUDIO</a></div></main>
 }
 
 export function CompletedEventPage({ event, theme }: { event: EventRecord; theme: EventTheme }) {

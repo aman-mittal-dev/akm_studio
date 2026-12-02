@@ -69,7 +69,7 @@ export default function HomePage() {
           <p className="eyebrow">A website as individual as your day</p>
           <div>
             <h2 className="section-title">Not just an invitation.<br />A home for your celebration.</h2>
-            <p className="mt-7 max-w-2xl text-lg leading-8 text-black/55">AKM Studio pairs thoughtful storytelling with refined digital design. Guests can discover your story, explore every ceremony, find the venue and respond—all through one elegant link.</p>
+            <p className="mt-7 max-w-2xl text-lg leading-8 text-black/55">AKM STUDIO pairs thoughtful storytelling with refined digital design. Guests can discover your story, explore every ceremony, find the venue and respond—all through one elegant link.</p>
           </div>
         </div>
       </section>
@@ -246,7 +246,7 @@ export default function HomePage() {
           </div>
           <div className="text-xs uppercase tracking-widest text-white/45">
             <Link className="mr-6 hover:text-white" to="/admin">Studio login</Link>
-            © 2026 AKM Studio · Prototype
+            © 2026 AKM STUDIO · Prototype
           </div>
         </div>
       </footer>

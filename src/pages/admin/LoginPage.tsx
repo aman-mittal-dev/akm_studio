@@ -42,7 +42,7 @@ export default function LoginPage() {
 
         <div>
           <p className="text-xs uppercase tracking-[.3em] text-[#d8ae72]">
-            AKM Studio
+            AKM STUDIO
           </p>
 
           <h1 className="mt-5 max-w-lg font-display text-7xl leading-[.92]">
