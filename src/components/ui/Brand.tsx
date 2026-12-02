@@ -8,3 +8,20 @@ export function Brand({ light = false }: { light?: boolean }) {
     </Link>
   )
 }
+
+// ----- Below code is use for logo image import -----
+
+// import { Link } from 'react-router'
+
+// export function Brand({ light = false }: { light?: boolean }) {
+//   return (
+//     <Link to="/" className={`inline-flex items-center gap-3 ${light ? 'text-white' : 'text-[#182b27]'}`}>
+//       <img 
+//         src="/images/logo.png" 
+//         alt="AKM Studio Logo" 
+//         className="h-9 w-9 rounded-full object-cover" 
+//       />
+//       <span className="font-display text-xl tracking-[.18em]">AKM</span>
+//     </Link>
+//   )
+// }
