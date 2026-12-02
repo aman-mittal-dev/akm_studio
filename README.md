@@ -1,4 +1,4 @@
-# Mohur — Event Website Design Studio
+# AKM — Event Website Design Studio
 
 A frontend-only commercial prototype for creating and managing bespoke event websites. Built with React, Vite, TypeScript, Tailwind CSS, React Router and Lucide icons.
 
@@ -19,8 +19,8 @@ pnpm build
 
 - Homepage: `/`
 - Admin: `/admin/login`
-- Demo email: `admin@mohur.demo`
-- Demo password: `mohur123`
+- Demo email: `admin@AKM.demo`
+- Demo password: `AKM123`
 - Public events use `/event/:slug` (for example, `/event/rahul-weds-priya`)
 - Expanded demos: `/event/midnight-on-the-roof`, `/event/himalayan-weekend`, `/event/after-dark-live`
 
@@ -30,7 +30,7 @@ The demo login is intentionally client-side and is **not secure authentication**
 
 Event records and RSVP responses are stored in browser `localStorage`. Admin login state uses `sessionStorage`. This data is local to one browser and is not shared, secure, backed up, or suitable for production. Hero, story, and closing images are stored as base64 data. Images are limited to 750 KB each, with per-gallery caps, to reduce the chance of exceeding browser storage limits. Browser quotas still vary and large collections can fail to save.
 
-The app has nine preloaded event records across weddings, housewarming, birthday, parties, travel, and stage/live events. Existing v1 records are normalized on read with safe defaults, and the three new demos are introduced once through a lightweight local schema migration. To fully restore demo data, clear `mohur_events_v1` and `mohur_events_schema`, then refresh.
+The app has nine preloaded event records across weddings, housewarming, birthday, parties, travel, and stage/live events. Existing v1 records are normalized on read with safe defaults, and the three new demos are introduced once through a lightweight local schema migration. To fully restore demo data, clear `AKM_events_v1` and `AKM_events_schema`, then refresh.
 
 ## Event media and lifecycle
 

@@ -5,8 +5,19 @@ import { categoryNames, demoEvents } from '../../data/events'
 import type { Ceremony, EventCategory, EventRecord, EventStatus, GallerySpeed, HeroPosition } from '../../data/types'
 import { eventStore } from '../../lib/storage'
 
+const createId = (): string => {
+  if (
+    typeof crypto !== 'undefined' &&
+    typeof crypto.randomUUID === 'function'
+  ) {
+    return crypto.randomUUID()
+  }
+
+  return `event_${Date.now()}_${Math.random().toString(36).slice(2, 10)}`
+}
+
 const emptyEvent = (): EventRecord => ({
-  id: crypto.randomUUID(), slug: '', title: '', category: 'hindu', design: 'hindu', status: 'draft', names: '', description: '',
+  id: createId(), slug: '', title: '', category: 'hindu', design: 'hindu', status: 'draft', names: '', description: '',
   date: '', endDate: '', time: '', venue: '', address: '', mapUrl: '', contact: '', language: 'English',
   publishDate: new Date().toISOString().slice(0, 10), expiryDate: '', archiveDate: '', ceremonies: [], gallery: [],
   heroImage: null, heroPosition: 'center', quote: '',
@@ -47,7 +58,18 @@ export default function EventFormPage() {
     eventStore.save({ ...event, status, expiryDate: event.archiveDate })
     navigate('/admin/events')
   }
-  const addCeremony = () => update('ceremonies', [...event.ceremonies, { id: crypto.randomUUID(), name: '', date: event.date, time: event.time, description: '' }])
+  const addCeremony = () =>
+  update('ceremonies', [
+    ...event.ceremonies,
+    {
+      id: createId(),
+      name: '',
+      date: event.date,
+      time: event.time,
+      description: '',
+    },
+  ])
+  
   const updateCeremony = (index: number, key: keyof Ceremony, value: string) => update('ceremonies', event.ceremonies.map((item, itemIndex) => itemIndex === index ? { ...item, [key]: value } : item))
 
   const readImages = (input: ChangeEvent<HTMLInputElement>, currentCount: number, maximum: number, onLoad: (value: string) => void) => {

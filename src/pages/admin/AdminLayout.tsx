@@ -6,9 +6,9 @@ import { Brand } from '../../components/ui/Brand'
 export default function AdminLayout() {
   const [open, setOpen] = useState(false)
   const navigate = useNavigate()
-  if (sessionStorage.getItem('mohur_admin') !== 'true') return <Navigate to="/admin/login" replace/>
+  if (sessionStorage.getItem('AKM_admin') !== 'true') return <Navigate to="/admin/login" replace/>
   const links = [{to:'/admin',label:'Overview',icon:LayoutDashboard,end:true},{to:'/admin/events',label:'Events',icon:CalendarRange},{to:'/admin/rsvps',label:'RSVP responses',icon:MessageSquareText}]
-  const logout = () => { sessionStorage.removeItem('mohur_admin'); navigate('/admin/login') }
+  const logout = () => { sessionStorage.removeItem('AKM_admin'); navigate('/admin/login') }
   return <div className="min-h-screen bg-[#f4f2ed] text-[#1a2926]">
     <aside className={`fixed inset-y-0 left-0 z-40 w-72 bg-[#14342d] p-6 text-white transition-transform lg:translate-x-0 ${open?'translate-x-0':'-translate-x-full'}`}>
       <div className="flex items-center justify-between"><Brand light/><button className="lg:hidden" onClick={()=>setOpen(false)}><X/></button></div>
